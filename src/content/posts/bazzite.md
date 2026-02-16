@@ -1,29 +1,35 @@
 ---
-title: Linuxの今後が見えてくる
-published: 2026-02-01
-description: A Chage in Linux World
+title: Bazzite試してみた
+published: 2026-02-16
+description: I have tried Bazzte.
 tags: [Linux]
 category: Linux
 draft: false
 ---
 
-# post Liuxへ動き出したlinux world
+# Bazzite
 
-https://xenospectrum.com/linux-kernel-continuity-plan-linus-torvalds-successor/
+Windowsには本当にウンザリさせられた。職場でも否応なくWindowsを使わざるを
+得ないが、使い勝手はまあいいとはいえない。マイクロソフトにベンダーロックインされている
+結果ではあるんだけど。
+PCにあるWindows11は速攻で削除。なぜ、ローカルアカウントでインストールできないんだ、
+納得いかん。ゲーミングに特化したLinux Distoributionがあるということで、Bazziteを
+選択した。
 
-34年にわたる独裁体制というか、メンテナーの頂点にいたLinus。彼がいなければ今日のリナックスもなかった。
-Linuxなかりせば、と思うことはある。
-MacOSでは力不足なので、Windowsという暗黒世界に包まれていただろう。
-
-# Game界の変化。
-これまでPCゲームするにはWindows一色だった。Windows11があまりにもクソということで、ゲーマーは
-選択肢を探している。
-そして、Linuxに注目が起こっている。Protonを噛ませることで、OSの差異を吸収し、Linuxでもゲームが
-できるようになってきた。これはWindowsにふれる時間を減らせるというだけでも有益だ。
-Mini PCにLinuxを入れて動かしているが、まあまあゲームができる。Steamの調子が悪いこともあるけど
-許容範囲。Windowsは勝手に更新を入れてくるからね！Windows Updateが予期せぬときに来るから嫌いだ。
-
-https://www.youtube.com/watch?v=i5NZF31QMRU
+# インストールに苦戦する。
+Bazziteはインストール方法が少々ややこしい。GPUの種類、デスクトップ環境、
+SteamDeck（こんな名前だっけ？）にするかでISOイメージが変わってくる。
+公式はKDE Plasmaデスクトップが推しだったらしいが、日本語入力が設定できず、苦戦した。
+Fcitxはあるのに、Mozcを設定することがなかなかできない。
+都合、７回も再インストールした結果、落ち着いたのが
+-GPU: Nvidia
+-Desktop:GNOME
+-Steam:traditional Desktop Enviroment(要はデスクトップ主体で動かす）
+これでなんとか、日本語入力もうまく行くようになった。
+以外だったのはソフトウェアを入れるGUIのBazzarがなかなか動かなかった。
+頭にきて放置したらうまく動くようになった。意味不明だが、時間がないのでそのまま
+進めることにした。
+今のところ、不審な不具合もない。Windowsテメーはおさらばだ。
 
 
 
