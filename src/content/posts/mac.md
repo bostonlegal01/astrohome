@@ -5,9 +5,14 @@ description: I have tried Bazzte.
 tags: [Mac]
 category: Mac
 draft: false
+
 ---
 
 # Mac
+
+![説明](../../assets/images/coffee.jpg)
+<img src="../../images/coffee.jpg" width="300" alt="コーヒー">
+<img src="../assets/images/coffee.jpg" width="50%" alt="コーヒー">
 
 Windowsには本当にウンザリさせられた。職場でも否応なくWindowsを使わざるを
 得ないが、使い勝手はまあいいとはいえない。マイクロソフトにベンダーロックインされている
