@@ -1,0 +1,223 @@
+.
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+├── astro.config.mjs
+├── biome.json
+├── dist
+├── docs
+│   ├── README.es.md
+│   ├── README.id.md
+│   ├── README.ja.md
+│   ├── README.ko.md
+│   ├── README.th.md
+│   ├── README.vi.md
+│   └── README.zh-CN.md
+├── frontmatter.json
+├── node_modules
+│   ├── @astrojs
+│   │   ├── check -> ../.pnpm/@astrojs+check@0.9.6_prettier@3.7.4_typescript@5.9.3/node_modules/@astrojs/check
+│   │   ├── rss -> ../.pnpm/@astrojs+rss@4.0.14/node_modules/@astrojs/rss
+│   │   ├── sitemap -> ../.pnpm/@astrojs+sitemap@3.6.0/node_modules/@astrojs/sitemap
+│   │   ├── svelte -> ../.pnpm/@astrojs+svelte@7.2.3_@types+node@24.5.2_astro@5.13.10_@types+node@24.5.2_jiti@1.21.7_lightni_g5fw535new7ftx2og47axh4qna/node_modules/@astrojs/svelte
+│   │   ├── tailwind -> ../.pnpm/@astrojs+tailwind@6.0.2_astro@5.13.10_@types+node@24.5.2_jiti@1.21.7_lightningcss@1.29.3_roll_7n4jf57bzqdl4ww6n4zpqtjqpq/node_modules/@astrojs/tailwind
+│   │   └── ts-plugin -> ../.pnpm/@astrojs+ts-plugin@1.10.6/node_modules/@astrojs/ts-plugin
+│   ├── @biomejs
+│   │   └── biome -> ../.pnpm/@biomejs+biome@2.2.5/node_modules/@biomejs/biome
+│   ├── @expressive-code
+│   │   ├── core -> ../.pnpm/@expressive-code+core@0.41.4/node_modules/@expressive-code/core
+│   │   ├── plugin-collapsible-sections -> ../.pnpm/@expressive-code+plugin-collapsible-sections@0.41.4/node_modules/@expressive-code/plugin-collapsible-sections
+│   │   └── plugin-line-numbers -> ../.pnpm/@expressive-code+plugin-line-numbers@0.41.4/node_modules/@expressive-code/plugin-line-numbers
+│   ├── @fontsource
+│   │   └── roboto -> ../.pnpm/@fontsource+roboto@5.2.9/node_modules/@fontsource/roboto
+│   ├── @fontsource-variable
+│   │   └── jetbrains-mono -> ../.pnpm/@fontsource-variable+jetbrains-mono@5.2.8/node_modules/@fontsource-variable/jetbrains-mono
+│   ├── @iconify
+│   │   └── svelte -> ../.pnpm/@iconify+svelte@4.2.0_svelte@5.39.8/node_modules/@iconify/svelte
+│   ├── @iconify-json
+│   │   ├── fa6-brands -> ../.pnpm/@iconify-json+fa6-brands@1.2.6/node_modules/@iconify-json/fa6-brands
+│   │   ├── fa6-regular -> ../.pnpm/@iconify-json+fa6-regular@1.2.4/node_modules/@iconify-json/fa6-regular
+│   │   ├── fa6-solid -> ../.pnpm/@iconify-json+fa6-solid@1.2.4/node_modules/@iconify-json/fa6-solid
+│   │   └── material-symbols -> ../.pnpm/@iconify-json+material-symbols@1.2.50/node_modules/@iconify-json/material-symbols
+│   ├── @rollup
+│   │   └── plugin-yaml -> ../.pnpm/@rollup+plugin-yaml@4.1.2_rollup@2.79.2/node_modules/@rollup/plugin-yaml
+│   ├── @swup
+│   │   ├── astro -> ../.pnpm/@swup+astro@1.7.0_@types+babel__core@7.20.5/node_modules/@swup/astro
+│   │   └── prettier-config -> ../.pnpm/@swup+prettier-config@1.1.0/node_modules/@swup/prettier-config
+│   ├── @tailwindcss
+│   │   └── typography -> ../.pnpm/@tailwindcss+typography@0.5.19_tailwindcss@3.4.19_yaml@2.8.2_/node_modules/@tailwindcss/typography
+│   ├── @types
+│   │   ├── hast -> ../.pnpm/@types+hast@3.0.4/node_modules/@types/hast
+│   │   ├── markdown-it -> ../.pnpm/@types+markdown-it@14.1.2/node_modules/@types/markdown-it
+│   │   ├── mdast -> ../.pnpm/@types+mdast@4.0.4/node_modules/@types/mdast
+│   │   └── sanitize-html -> ../.pnpm/@types+sanitize-html@2.16.0/node_modules/@types/sanitize-html
+│   ├── astro -> .pnpm/astro@5.13.10_@types+node@24.5.2_jiti@1.21.7_lightningcss@1.29.3_rollup@2.79.2_sass@1.80.4_st_s7hqsa4qywm5m5vu4ywkwg7ioa/node_modules/astro
+│   ├── astro-expressive-code -> .pnpm/astro-expressive-code@0.41.4_astro@5.13.10_@types+node@24.5.2_jiti@1.21.7_lightningcss@1.29.3_cs6yzspxutclwjrihq5iwlaxry/node_modules/astro-expressive-code
+│   ├── astro-icon -> .pnpm/astro-icon@1.1.5/node_modules/astro-icon
+│   ├── hastscript -> .pnpm/hastscript@9.0.1/node_modules/hastscript
+│   ├── katex -> .pnpm/katex@0.16.27/node_modules/katex
+│   ├── markdown-it -> .pnpm/markdown-it@14.1.0/node_modules/markdown-it
+│   ├── mdast-util-to-string -> .pnpm/mdast-util-to-string@4.0.0/node_modules/mdast-util-to-string
+│   ├── overlayscrollbars -> .pnpm/overlayscrollbars@2.12.0/node_modules/overlayscrollbars
+│   ├── pagefind -> .pnpm/pagefind@1.4.0/node_modules/pagefind
+│   ├── photoswipe -> .pnpm/photoswipe@5.4.4/node_modules/photoswipe
+│   ├── postcss-import -> .pnpm/postcss-import@16.1.1_postcss@8.5.6/node_modules/postcss-import
+│   ├── postcss-nesting -> .pnpm/postcss-nesting@13.0.2_postcss@8.5.6/node_modules/postcss-nesting
+│   ├── prettier -> .pnpm/prettier@3.7.4/node_modules/prettier
+│   ├── reading-time -> .pnpm/reading-time@1.5.0/node_modules/reading-time
+│   ├── rehype-autolink-headings -> .pnpm/rehype-autolink-headings@7.1.0/node_modules/rehype-autolink-headings
+│   ├── rehype-components -> .pnpm/rehype-components@0.3.0/node_modules/rehype-components
+│   ├── rehype-katex -> .pnpm/rehype-katex@7.0.1/node_modules/rehype-katex
+│   ├── rehype-slug -> .pnpm/rehype-slug@6.0.0/node_modules/rehype-slug
+│   ├── remark-directive -> .pnpm/remark-directive@3.0.1/node_modules/remark-directive
+│   ├── remark-directive-rehype -> .pnpm/remark-directive-rehype@0.4.2/node_modules/remark-directive-rehype
+│   ├── remark-github-admonitions-to-directives -> .pnpm/remark-github-admonitions-to-directives@1.0.5/node_modules/remark-github-admonitions-to-directives
+│   ├── remark-math -> .pnpm/remark-math@6.0.0/node_modules/remark-math
+│   ├── remark-sectionize -> .pnpm/remark-sectionize@2.1.0/node_modules/remark-sectionize
+│   ├── sanitize-html -> .pnpm/sanitize-html@2.17.0/node_modules/sanitize-html
+│   ├── sharp -> .pnpm/sharp@0.34.5/node_modules/sharp
+│   ├── stylus -> .pnpm/stylus@0.64.0/node_modules/stylus
+│   ├── svelte -> .pnpm/svelte@5.39.8/node_modules/svelte
+│   ├── tailwindcss -> .pnpm/tailwindcss@3.4.19_yaml@2.8.2/node_modules/tailwindcss
+│   ├── typescript -> .pnpm/typescript@5.9.3/node_modules/typescript
+│   ├── unist-util-visit -> .pnpm/unist-util-visit@5.0.0/node_modules/unist-util-visit
+│   └── volar-service-prettier -> .pnpm/volar-service-prettier@0.0.67_@volar+language-service@2.4.27_prettier@3.7.4/node_modules/volar-service-prettier
+├── package.json
+├── pagefind.yml
+├── pnpm-lock.yaml
+├── postcss.config.mjs
+├── proud-proxima
+├── public
+│   └── favicon
+│       ├── favicon-dark-128.png
+│       ├── favicon-dark-180.png
+│       ├── favicon-dark-192.png
+│       ├── favicon-dark-32.png
+│       ├── favicon-light-128.png
+│       ├── favicon-light-180.png
+│       ├── favicon-light-192.png
+│       └── favicon-light-32.png
+├── scripts
+│   └── new-post.js
+├── src
+│   ├── assets
+│   │   └── images
+│   │       ├── coding-engineer.png
+│   │       ├── demo-avatar.png
+│   │       ├── demo-banner.png
+│   │       └── steam_machine.jpg
+│   ├── backup
+│   │   ├── draft.md
+│   │   ├── expressive-code.md
+│   │   ├── guide
+│   │   │   ├── cover.jpeg
+│   │   │   └── index.md
+│   │   ├── markdown-extended.md
+│   │   ├── markdown.md
+│   │   ├── myfirst01.md
+│   │   └── video.md
+│   ├── components
+│   │   ├── ArchivePanel.svelte
+│   │   ├── ConfigCarrier.astro
+│   │   ├── Footer.astro
+│   │   ├── GlobalStyles.astro
+│   │   ├── LightDarkSwitch.svelte
+│   │   ├── Navbar.astro
+│   │   ├── PostCard.astro
+│   │   ├── PostMeta.astro
+│   │   ├── PostPage.astro
+│   │   ├── Search.svelte
+│   │   ├── control
+│   │   │   ├── BackToTop.astro
+│   │   │   ├── ButtonLink.astro
+│   │   │   ├── ButtonTag.astro
+│   │   │   └── Pagination.astro
+│   │   ├── misc
+│   │   │   ├── ImageWrapper.astro
+│   │   │   ├── License.astro
+│   │   │   └── Markdown.astro
+│   │   └── widget
+│   │       ├── Categories.astro
+│   │       ├── DisplaySettings.svelte
+│   │       ├── NavMenuPanel.astro
+│   │       ├── Profile.astro
+│   │       ├── SideBar.astro
+│   │       ├── TOC.astro
+│   │       ├── Tags.astro
+│   │       └── WidgetLayout.astro
+│   ├── config.ts
+│   ├── constants
+│   │   ├── constants.ts
+│   │   ├── icon.ts
+│   │   └── link-presets.ts
+│   ├── content
+│   │   ├── config.ts
+│   │   ├── posts
+│   │   │   ├── applehikeprise.md
+│   │   │   ├── bazzite.md
+│   │   │   ├── firstpost.md
+│   │   │   ├── mac.md
+│   │   │   ├── postlinux.md
+│   │   │   └── steamreleased.md
+│   │   └── spec
+│   │       └── about.md
+│   ├── env.d.ts
+│   ├── global.d.ts
+│   ├── i18n
+│   │   ├── i18nKey.ts
+│   │   ├── languages
+│   │   │   ├── en.ts
+│   │   │   ├── es.ts
+│   │   │   ├── id.ts
+│   │   │   ├── ja.ts
+│   │   │   ├── ko.ts
+│   │   │   ├── th.ts
+│   │   │   ├── tr.ts
+│   │   │   ├── vi.ts
+│   │   │   ├── zh_CN.ts
+│   │   │   └── zh_TW.ts
+│   │   └── translation.ts
+│   ├── layouts
+│   │   ├── Layout.astro
+│   │   └── MainGridLayout.astro
+│   ├── pages
+│   │   ├── [...page].astro
+│   │   ├── about.astro
+│   │   ├── archive.astro
+│   │   ├── posts
+│   │   │   └── [...slug].astro
+│   │   ├── robots.txt.ts
+│   │   └── rss.xml.ts
+│   ├── plugins
+│   │   ├── expressive-code
+│   │   │   ├── custom-copy-button.ts
+│   │   │   └── language-badge.ts
+│   │   ├── rehype-component-admonition.mjs
+│   │   ├── rehype-component-github-card.mjs
+│   │   ├── remark-directive-rehype.js
+│   │   ├── remark-excerpt.js
+│   │   └── remark-reading-time.mjs
+│   ├── styles
+│   │   ├── expressive-code.css
+│   │   ├── main.css
+│   │   ├── markdown-extend.styl
+│   │   ├── markdown.css
+│   │   ├── markdown.txt
+│   │   ├── photoswipe.css
+│   │   ├── scrollbar.css
+│   │   ├── transition.css
+│   │   └── variables.styl
+│   ├── types
+│   │   └── config.ts
+│   └── utils
+│       ├── content-utils.ts
+│       ├── date-utils.ts
+│       ├── setting-utils.ts
+│       └── url-utils.ts
+├── svelte.config.js
+├── tailwind.config.cjs
+├── tree.txt
+├── tsconfig.json
+└── vercel.json
+
+98 directories, 123 files
