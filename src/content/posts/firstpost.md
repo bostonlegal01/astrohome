@@ -1,7 +1,7 @@
 ---
 title: 初投稿だ！
-published: 2026-01-31
-description: A First Post
+published: 2026-12-18
+description: A Crazy Post
 tags: [Markdown, Blogging, Demo]
 category: Examples
 draft: false
